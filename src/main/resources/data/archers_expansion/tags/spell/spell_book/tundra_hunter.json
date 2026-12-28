@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "ffl_spell:pack_command",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "item.ffl_spell.spell_scroll/pack_command": "Pack Command Spell Scroll",
+  "spell.ffl_spell.pack_command.name": "Pack Command",
+  "spell.ffl_spell.pack_command.description": "Sends your nearby dogs to attack the targeted mob. Requires holding a melee, magic, or ranged weapon."
+}

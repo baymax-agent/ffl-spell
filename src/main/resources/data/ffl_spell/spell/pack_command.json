@@ -1,0 +1,43 @@
+{
+  "school": "spell_power:generic",
+  "secondary_archetype": "ANY",
+  "type": "ACTIVE",
+  "range": 24.0,
+  "tier": 6,
+  "sub_tier": 99,
+  "group": "friendsforlife",
+  "learn": {
+    "level_cost_per_tier": 1,
+    "level_requirement_per_tier": 1
+  },
+  "active": {
+    "cast": {
+      "duration": 0.0
+    }
+  },
+  "target": {
+    "type": "AIM",
+    "aim": {
+      "required": true
+    }
+  },
+  "deliver": {
+    "type": "DIRECT"
+  },
+  "impacts": [
+    {
+      "action": {
+        "type": "CUSTOM",
+        "custom": {
+          "intent": "HARMFUL",
+          "handler": "ffl_spell:pack_command"
+        }
+      }
+    }
+  ],
+  "cost": {
+    "cooldown": {
+      "duration": 5.0
+    }
+  }
+}

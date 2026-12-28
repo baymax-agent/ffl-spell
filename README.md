@@ -1,0 +1,23 @@
+# Friends For Life - Pack Command
+
+Spell Engine addon for Minecraft 1.21.1 (NeoForge).
+
+Adds:
+
+- **Pack Command** — an instant, targeted utility spell (`ffl_spell:pack_command`) that sends the caster's nearby Guardian-mode friends (tamed wolves owned by the caster) to attack the targeted mob.
+- The caster must hold a melee, magic, or ranged weapon in either hand to cast it.
+- The spell is tier 6 / sub-tier 99, so it sorts after the existing spellbook spells and does not take the first slot. It is added to every spellbook pool on the server.
+- A shapeless-shaped recipe for a **Pack Command Spell Scroll**:
+
+```
+  Paper
+Bone  Book and Quill  Collar
+```
+
+Result: `spell_engine:spell_scroll` carrying `ffl_spell:pack_command`.
+
+## Build
+
+CI builds the jar on every push to `main` (`.github/workflows/build.yml`) and uploads the artifact as `ffl-spell-jar`. No local gradle build is needed.
+
+The workflow downloads the Spell Engine 1.10.9 NeoForge jar into `libs/` as a compile-only API dependency. Friends For Life is required at runtime (`friendsforlife` >= 1.4.0) and is accessed through the vanilla wolf/owner API so there is no compile-time dependency on its internal classes.

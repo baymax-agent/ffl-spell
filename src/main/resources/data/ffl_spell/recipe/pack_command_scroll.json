@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " P ",
+    "BQC"
+  ],
+  "key": {
+    "P": {
+      "item": "minecraft:paper"
+    },
+    "B": {
+      "item": "minecraft:bone"
+    },
+    "Q": {
+      "item": "minecraft:writable_book"
+    },
+    "C": {
+      "item": "friendsforlife:collar"
+    }
+  },
+  "result": {
+    "id": "spell_engine:spell_scroll",
+    "count": 1,
+    "components": {
+      "spell_engine:spell_container": {
+        "spell_ids": [
+          "ffl_spell:pack_command"
+        ]
+      },
+      "spell_engine:item_model": "ffl_spell:item/spell_scroll/pack_command",
+      "minecraft:item_name": {
+        "translate": "item.ffl_spell.spell_scroll/pack_command"
+      }
+    }
+  }
+}
