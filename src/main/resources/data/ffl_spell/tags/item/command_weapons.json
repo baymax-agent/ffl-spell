@@ -25,6 +25,11 @@
     },
     "minecraft:bow",
     "minecraft:crossbow",
-    "minecraft:trident"
+    "minecraft:trident",
+    "minecraft:mace",
+    {
+      "id": "#minecraft:enchantable/weapon",
+      "required": false
+    }
   ]
 }

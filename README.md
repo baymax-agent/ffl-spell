@@ -7,12 +7,14 @@ Adds:
 - **Pack Command** — an instant, targeted utility spell (`ffl_spell:pack_command`) that sends the caster's nearby Guardian-mode friends (tamed wolves owned by the caster) to attack the targeted mob.
 - The caster must hold a melee, magic, or ranged weapon in either hand to cast it.
 - The spell is tier 6 / sub-tier 99, so it sorts after the existing spellbook spells and does not take the first slot. It is added to every spellbook pool on the server.
-- A shapeless-shaped recipe for a **Pack Command Spell Scroll**:
+- A shaped recipe for a **Pack Command Spell Scroll**:
 
 ```
-  Paper
-Bone  Book and Quill  Collar
+ . P .
+ B Q C
 ```
+
+`P` = paper, `B` = bone, `Q` = book and quill, `C` = Friends For Life collar; one of each.
 
 Result: `spell_engine:spell_scroll` carrying `ffl_spell:pack_command`.
 
