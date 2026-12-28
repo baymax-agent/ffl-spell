@@ -29,9 +29,7 @@
         ]
       },
       "spell_engine:item_model": "ffl_spell:item/spell_scroll/pack_command",
-      "minecraft:item_name": {
-        "translate": "item.ffl_spell.spell_scroll/pack_command"
-      }
+      "minecraft:item_name": "{\"translate\":\"item.ffl_spell.spell_scroll/pack_command\"}"
     }
   }
 }
