@@ -20,4 +20,4 @@ Result: `spell_engine:spell_scroll` carrying `ffl_spell:pack_command`.
 
 CI builds the jar on every push to `main` (`.github/workflows/build.yml`) and uploads the artifact as `ffl-spell-jar`. No local gradle build is needed.
 
-The workflow downloads the Spell Engine 1.10.9 NeoForge jar into `libs/` as a compile-only API dependency. Friends For Life is required at runtime (`friendsforlife` >= 1.4.0) and is accessed through the vanilla wolf/owner API so there is no compile-time dependency on its internal classes.
+The workflow downloads the Spell Engine 1.10.9 and Spell Power 1.6.0 NeoForge jars into `libs/` as compile-only API dependencies. Friends For Life is required at runtime (`friendsforlife` >= 1.4.0) and is accessed through the vanilla wolf/owner API so there is no compile-time dependency on its internal classes.

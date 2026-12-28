@@ -23,6 +23,7 @@ jobs:
         run: |
           mkdir -p libs
           curl -fsSL -o libs/spell_engine.jar "https://cdn.modrinth.com/data/XvoWJaA2/versions/IYoY9AHA/spell_engine-neoforge-1.10.9%2B1.21.1.jar"
+          curl -fsSL -o libs/spell_power.jar "https://cdn.modrinth.com/data/8ooWzSQP/versions/RFCD8Aio/spell_power-neoforge-1.6.0%2B1.21.1.jar"
       - name: Build
         run: ./gradlew build --no-daemon
       - uses: actions/upload-artifact@v4

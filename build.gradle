@@ -27,6 +27,7 @@ repositories {
 
 dependencies {
     compileOnly files('libs/spell_engine.jar')
+    compileOnly files('libs/spell_power.jar')
 }
 
 tasks.withType(JavaCompile).configureEach {
