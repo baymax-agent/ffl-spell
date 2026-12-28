@@ -12,7 +12,20 @@
   },
   "active": {
     "cast": {
-      "duration": 0.0
+      "duration": 10.0,
+      "type": "CHARGE",
+      "charge": {
+        "min_release_ratio": 0.0,
+        "output_scaling": 0.0
+      },
+      "animation": {
+        "id": "spell_engine:one_handed_area_charge"
+      }
+    }
+  },
+  "release": {
+    "animation": {
+      "id": "spell_engine:one_handed_area_release"
     }
   },
   "target": {
@@ -38,6 +51,11 @@
   "cost": {
     "cooldown": {
       "duration": 5.0
+    },
+    "item": {
+      "id": "minecraft:bone",
+      "amount": 1,
+      "consume": true
     }
   }
 }

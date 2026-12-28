@@ -4,9 +4,15 @@ Spell Engine addon for Minecraft 1.21.1 (NeoForge).
 
 Adds:
 
-- **Pack Command** — an instant, targeted utility spell (`ffl_spell:pack_command`) that sends the caster's nearby Guardian-mode friends (tamed wolves owned by the caster) to attack the targeted mob.
-- The caster must hold a melee, magic, or ranged weapon in either hand to cast it.
+- **Pack Command** — a charged, targeted utility spell (`ffl_spell:pack_command`) that sends the caster's nearby Guardian-mode friends (tamed wolves owned by the caster) to attack the targeted mob.
+  - Hold the cast key to highlight the mob under the crosshair for up to 10 seconds, then release to command the pack.
+  - The caster must hold a melee, magic, or ranged weapon in either hand to cast it.
+  - Costs 1 Bone from the caster's inventory; the spell cannot start without one.
+  - Commanded wolves gain Speed II for 10 seconds.
+  - Engaged wolves (with a live target) are not teleported back to their owner by `FollowOwnerGoal` / `TamableAnimal.tryToTeleportToOwner` until they lose the target.
+  - 5-second cooldown.
 - The spell is tier 6 / sub-tier 99, so it sorts after the existing spellbook spells and does not take the first slot. It is added to every spellbook pool on the server.
+- Spell glyph at `assets/ffl_spell/textures/spell/pack_command.png`.
 - A shaped recipe for a **Pack Command Spell Scroll**:
 
 ```

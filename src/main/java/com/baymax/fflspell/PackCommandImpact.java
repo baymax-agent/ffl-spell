@@ -4,6 +4,8 @@ import net.minecraft.core.Holder;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.tags.TagKey;
+import net.minecraft.world.effect.MobEffectInstance;
+import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Mob;
@@ -28,6 +30,10 @@ public final class PackCommandImpact {
 
     /** Dogs within this radius of the caster answer the call. */
     private static final double DOG_RANGE = 32.0;
+
+    /** Commanded dogs gain Movement Speed II (+40%) for 10 seconds. */
+    private static final int COMMAND_SPEED_DURATION_TICKS = 10 * 20;
+    private static final int COMMAND_SPEED_AMPLIFIER = 1;
 
     private PackCommandImpact() {
     }
@@ -91,6 +97,14 @@ public final class PackCommandImpact {
         for (Wolf dog : dogs) {
             dog.setOrderedToSit(false);
             dog.setTarget(targetLiving);
+            dog.addEffect(new MobEffectInstance(
+                    MobEffects.MOVEMENT_SPEED,
+                    COMMAND_SPEED_DURATION_TICKS,
+                    COMMAND_SPEED_AMPLIFIER,
+                    false,
+                    false,
+                    true
+            ));
         }
         return new SpellHandlers.ImpactResult(true, false);
     }

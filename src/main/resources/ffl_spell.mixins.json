@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "com.baymax.fflspell.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "FollowOwnerGoalMixin",
+    "TamableAnimalMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

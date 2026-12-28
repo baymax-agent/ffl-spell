@@ -4,10 +4,13 @@ license="MIT"
 
 [[mods]]
 modId="ffl_spell"
-version="1.0.0"
+version="1.1.0"
 displayName="Friends For Life - Pack Command"
 description='''Adds the Pack Command spell to Spell Engine for Friends For Life dogs, plus a craftable spell scroll recipe.'''
 authors="baymax-agent"
+
+[[mixins]]
+config = "ffl_spell.mixins.json"
 
 [[dependencies.ffl_spell]]
 modId="neoforge"
